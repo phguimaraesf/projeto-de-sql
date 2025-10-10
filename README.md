@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # projeto-de-sql
 =======
 # Projeto SQL - Banco de Dados para E-commerce
